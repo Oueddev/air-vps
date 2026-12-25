@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://oueddev.github.io/air-vps/sitemap.xml
