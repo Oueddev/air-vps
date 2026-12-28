@@ -255,12 +255,31 @@
     });
   }
 
+  /* ---------- 8. Photo du président : agrandissement au clic ---------- */
+  function initPresidentLightbox() {
+    var btn = document.getElementById("presidentZoom");
+    if (!btn) return;
+    var box = document.createElement("div");
+    box.className = "president-lightbox";
+    box.setAttribute("role", "dialog");
+    box.setAttribute("aria-modal", "true");
+    box.setAttribute("aria-label", "Photo de Monsieur le Président Gompiga Cyprien OUEDRAOGO");
+    box.innerHTML = '<button type="button" class="president-lightbox__close" aria-label="Fermer">✕</button><img src="img/president.jpg?v=6" alt="Monsieur le Président Gompiga Cyprien OUEDRAOGO à son bureau"><div class="president-lightbox__cap">Monsieur le Président Gompiga Cyprien OUEDRAOGO</div>';
+    document.body.appendChild(box);
+    function open() { box.classList.add("open"); document.body.classList.add("modal-open"); box.querySelector("button").focus(); }
+    function close() { box.classList.remove("open"); document.body.classList.remove("modal-open"); btn.focus(); }
+    btn.addEventListener("click", open);
+    box.addEventListener("click", function (e) { if (e.target === box || e.target.closest(".president-lightbox__close")) close(); });
+    document.addEventListener("keydown", function (e) { if (e.key === "Escape" && box.classList.contains("open")) close(); });
+  }
+
   document.addEventListener("DOMContentLoaded", function () {
     initReveal();
     initCounters();
     initChrome();
     initModal();
     initForm();
+    initPresidentLightbox();
     fixTree(document.body);
   });
 })();
