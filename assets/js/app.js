@@ -12,56 +12,56 @@
   /* ---------- 1. Fiches services (contenu repris du site d'origine) ---------- */
   var SERVICES = {
     famille: {
-      img: "img/famille.jpg",
+      img: "img/famille.jpg?v=5",
       title: "Enquête familiale",
       intro: "Nos enquêtes familiales sont menées avec rigueur et discrétion pour vous fournir les preuves nécessaires à la défense de vos droits. Que ce soit dans le cadre d'une procédure de divorce, de garde d'enfant ou de révision de pension alimentaire, notre équipe d'enquêteurs privés agréés vous accompagne du début à la fin de votre procédure. Conformément à l'article 9 du Code de procédure civile, « il incombe à chaque partie de prouver, conformément à la loi, les faits nécessaires au succès de sa prétention ».",
       sub: "Ce que nous prenons en charge",
       items: ["Constat d'adultère / Infidélité", "Vie en communauté", "Révision de pension alimentaire", "Révision de prestation compensatoire", "Organisation d'insolvabilité", "Garde des enfants", "Carences éducatives", "Contrôle des fréquentations", "Recherche de personne"]
     },
     civile: {
-      img: "img/civile.jpg",
+      img: "img/civile.jpg?v=5",
       title: "Enquête civile",
       intro: "Notre service d'enquête civile vous accompagne dans la recherche d'informations fiables, précises et confidentielles pour résoudre vos litiges civils et faire valoir vos droits. Que ce soit pour des affaires de voisinage, des différends familiaux, des vérifications de moralité ou des litiges fonciers, notre équipe vous fournit des rapports détaillés et exploitables devant les juridictions compétentes.",
       sub: "Nos domaines d'intervention",
       items: ["Conflits de voisinage", "Affaires familiales", "Enquête de moralité", "Litiges fonciers", "Collecte d'informations : entretiens, observations, documents", "Analyse juridique des éléments exploitables", "Rapport final structuré"]
     },
     entreprise: {
-      img: "img/entreprise.jpg",
+      img: "img/entreprise.jpg?v=5",
       title: "Enquête d'entreprise",
       intro: "Nos investigations recoupent les diverses méthodologies utilisées par les Agents de Recherches Privées (ARP) ainsi qu'en intelligence économique (IE) : enquête terrain et surveillance, veille, enquêtes financières et commerciales. Nous maîtrisons l'ensemble de la chaîne du renseignement pour répondre efficacement à vos attentes et protéger votre entreprise contre toute atteinte à sa sûreté.",
       sub: "Ce que nous prenons en charge",
       items: ["Vol de fichiers clients", "Vol et fraudes internes", "Débauchage de salariés", "Non-respect de clauses contractuelles", "Dénigrement concurrentiel", "Contrôle d'activité du personnel"]
     },
     assurance: {
-      img: "img/assurance.jpg",
+      img: "img/assurance.jpg?v=5",
       title: "Enquête pour les assurances",
       intro: "L'Agence privée d'Investigation et de Recherche – Vigie Protect SARL (AIR-VPS) fournit une assistance précieuse aux sociétés d'assurance dans la vérification des déclarations des assurés et dans l'identification des fraudes. Grâce à des enquêtes de terrain rigoureuses et à une analyse minutieuse des documents, nous garantissons des informations précises, contribuant ainsi à l'équité du système d'assurance et à la réduction des pertes financières liées aux fraudes.",
       sub: "Ce que nous prenons en charge",
       items: ["Vérification d'un sinistre", "Recherche de fraudes à l'assurance", "Contrôle des factures produites pour indemnisation", "Enquêtes de terrain rigoureuses", "Analyse des documents d'assurance"]
     },
     finance: {
-      img: "img/finance.jpg",
+      img: "img/finance.jpg?v=5",
       title: "Enquête financière",
       intro: "Nos enquêtes financières permettent de répertorier les actifs et les états financiers d'un individu ou d'une société, au Burkina Faso comme à l'étranger. Dans un monde où l'incertitude économique est croissante, disposer d'informations financières fiables sur un client, un concurrent, un fournisseur ou un associé est une nécessité stratégique.",
       sub: "Ce que nous prenons en charge",
       items: ["Recherche d'actifs", "Recherche d'éléments financiers", "Recherche de patrimoine", "Recherche de débiteurs", "Analyse ciblée à partir de bases spécialisées", "Interventions nationales et internationales"]
     },
     cyber: {
-      img: "img/cyber.jpg",
+      img: "img/cyber.jpg?v=5",
       title: "Investigations cybernétiques",
       intro: "Les Nouvelles Technologies de l'Information et de la Communication ont facilité les échanges d'informations et la digitalisation des processus, mais elles ont également exposé les entreprises à des menaces invisibles et complexes à maîtriser. Face à cette vulnérabilité, le pôle « cyber-investigations » de AIR-VPS met à votre disposition des services techniques avancés pour vous aider à surmonter ces défis sécuritaires.",
       sub: "Ce que nous prenons en charge",
       items: ["Cyberharcèlement", "Diffamation sur Internet", "Contrefaçons", "Désinformation numérique", "Pré-embauche de salarié ou partenaire", "Recueil de preuves numériques", "Audit de sécurité et mesures de protection"]
     },
     renseignement: {
-      img: "img/renseignement.jpg",
+      img: "img/renseignement.jpg?v=5",
       title: "Renseignements commerciaux",
       intro: "Dans un contexte économique tendu, savoir permet d'éviter les déconvenues et d'anticiper les risques potentiels. Le chef d'entreprise doit connaître son environnement et les acteurs avec lesquels il collabore. Le renseignement commercial se définit comme la recherche et l'interprétation systématique de l'information ouverte et confidentielle afin de décrypter les intentions des acteurs et de connaître leurs capacités.",
       sub: "Ce que nous prenons en charge",
       items: ["Gestion du risque client et fournisseur", "Analyse financière", "Analyse de l'activité réelle", "Analyse des produits et du marketing concurrents", "Pratiques commerciales", "Client mystère"]
     },
     audit: {
-      img: "img/audit.jpg",
+      img: "img/audit.jpg?v=5",
       title: "Audits",
       intro: "Notre service d'audit vise à évaluer la conformité, l'efficacité et la performance de vos processus internes. Grâce à une équipe d'experts, nous identifions les points d'amélioration et vous accompagnons dans la mise en œuvre de solutions durables. Que ce soit pour un audit financier, organisationnel ou de sécurité informatique, notre approche rigoureuse garantit des résultats fiables et exploitables.",
       sub: "Ce que nous prenons en charge",
